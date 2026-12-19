@@ -16,7 +16,7 @@ Fase 01: repositorio y entorno Python validados. Desarrollo y ejecución de note
 
 ## Entorno de trabajo
 
-Python 3.12.6 y Visual Studio Code con las extensiones Python y Jupyter. Seleccionar `.venv/Scripts/python.exe` como intérprete y kernel.
+Visual Studio Code con las extensiones Python y Jupyter. Flujo validado por el autor: abrir el notebook con el kernel Python activo, ejecutar la celda inicial `%pip install` y luego todas las celdas. Se recomienda mantener un entorno aislado cuando resulte práctico.
 
 ```powershell
 python -m venv .venv
@@ -25,7 +25,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pytest tests/test_entorno.py -q
 ```
 
-Abrir `00_Prueba_Entorno.ipynb` en VS Code y ejecutar todas las celdas. No se requiere Google Colab. La modalidad local es una excepción elegida por el autor a la plataforma citada en la guía; confirmar aceptación del docente. El entorno y la prueba no utilizan datos reales.
+Abrir `00_Prueba_Entorno.ipynb` en VS Code, instalar las librerías desde la primera celda y ejecutar todas las celdas. Los comandos anteriores y `requirements.txt` quedan como alternativa de reproducibilidad; no son necesarios para repetir la instalación en cada notebook. No se requiere Google Colab. La modalidad local es una excepción elegida por el autor a la plataforma citada en la guía; confirmar aceptación del docente. El entorno y la prueba no utilizan datos reales.
 
 ## Autor
 Manuel Jhonnathan Abanto Flores - Grupo 9.
