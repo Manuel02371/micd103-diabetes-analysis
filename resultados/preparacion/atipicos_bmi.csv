@@ -1,0 +1,4 @@
+metodo,limite_inferior,limite_superior,marcados,porcentaje
+IQR 1.5,13.5,41.5,9847,3.8817
+Z-score |z| > 3,8.556320080467689,48.208407134921785,2963,1.168
+Coinciden ambos,,,2963,1.168

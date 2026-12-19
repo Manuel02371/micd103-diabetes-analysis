@@ -1,0 +1,23 @@
+﻿variable,rol,tipo_estadistico,descripcion,min_observado,max_observado,valores_distintos
+Diabetes_binary,Objetivo,Binaria,Estado autorreportado: 0 sin diabetes; 1 prediabetes o diabetes,0.0,1.0,2
+HighBP,Predictor,Binaria,Hipertensión,0.0,1.0,2
+HighChol,Predictor,Binaria,Colesterol alto,0.0,1.0,2
+CholCheck,Predictor,Binaria,Control de colesterol,0.0,1.0,2
+BMI,Predictor,Cuantitativa,Índice de masa corporal,12.0,98.0,84
+Smoker,Predictor,Binaria,Antecedente de tabaquismo,0.0,1.0,2
+Stroke,Predictor,Binaria,Antecedente de accidente cerebrovascular,0.0,1.0,2
+HeartDiseaseorAttack,Predictor,Binaria,Antecedente de enfermedad coronaria o infarto,0.0,1.0,2
+PhysActivity,Predictor,Binaria,Actividad física,0.0,1.0,2
+Fruits,Predictor,Binaria,Consumo de fruta,0.0,1.0,2
+Veggies,Predictor,Binaria,Consumo de verduras,0.0,1.0,2
+HvyAlcoholConsump,Predictor,Binaria,Indicador de consumo elevado de alcohol,0.0,1.0,2
+AnyHealthcare,Predictor,Binaria,Acceso a cobertura sanitaria,0.0,1.0,2
+NoDocbcCost,Predictor,Binaria,Dificultad de acceso a consulta por costo,0.0,1.0,2
+GenHlth,Predictor,Ordinal,Salud general percibida (categorías ordinales),1.0,5.0,5
+MentHlth,Predictor,Conteo discreto,Días de mala salud mental,0.0,30.0,31
+PhysHlth,Predictor,Conteo discreto,Días de mala salud física,0.0,30.0,31
+DiffWalk,Predictor,Binaria,Dificultad para caminar,0.0,1.0,2
+Sex,Predictor,Binaria,Sexo codificado,0.0,1.0,2
+Age,Predictor,Ordinal,"Grupo etario codificado, no edad en años",1.0,13.0,13
+Education,Predictor,Ordinal,Nivel educativo codificado,1.0,6.0,6
+Income,Predictor,Ordinal,Tramo de ingreso codificado,1.0,8.0,8

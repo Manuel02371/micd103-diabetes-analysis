@@ -1,0 +1,16 @@
+{
+  "archivo": "diabetes_binary_health_indicators_BRFSS2015.csv",
+  "sha256": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+  "bytes": 22738154,
+  "filas": 253680,
+  "columnas": 22,
+  "nulos": 0,
+  "filas_repetidas": 24206,
+  "fuera_dominio_basico": 0,
+  "clases": {
+    "0": 218334,
+    "1": 35346
+  },
+  "memoria_mib": 42.58,
+  "semilla": 42
+}

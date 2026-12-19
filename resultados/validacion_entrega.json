@@ -1,0 +1,33 @@
+{
+  "filas": 253680,
+  "columnas": 22,
+  "sha256_original": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+  "sha256_preparado": "4b702ecd2e80e431148cf29f12158928a2b401e97a65ddb7293ad5e6dc1a6f60",
+  "modelo": "Random Forest",
+  "segundos_por_etapa": {
+    "Auditoría inicial": 3.222,
+    "Preparación de datos": 12.764,
+    "Análisis exploratorio": 22.821,
+    "Inferencia": 9.249,
+    "Modelamiento": 41.408
+  },
+  "segundos_calculo_total": 89.819,
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "plotly": "7.2.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "memoria_antes_mib": 42.5795,
+  "memoria_despues_mib": 5.3225,
+  "validacion": "copia limpia local con solo CSV fuente y código; dependencias preinstaladas",
+  "celdas_codigo_ejecutadas": 63,
+  "segundos_validacion_total": 98.061,
+  "metricas_modelo_coinciden": true,
+  "dashboard_html_generado": true
+}
