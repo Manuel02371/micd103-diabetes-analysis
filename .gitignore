@@ -1,0 +1,23 @@
+# Entornos, cachés y archivos generados
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Credenciales y configuración privada
+.env
+.env.*
+kaggle.json
+*.pem
+
+# Datos originales (no redistribuir sin revisar licencia)
+datos/*.csv
+datos/*.parquet
+datos/*.zip
+datos/raw/
+!datos/diccionario_datos.csv
+
+# Archivos temporales de Office
+~$*
