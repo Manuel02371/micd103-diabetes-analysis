@@ -21,3 +21,6 @@ datos/raw/
 
 # Archivos temporales de Office
 ~$*
+
+# Evidencias y manual privado (no versionar)
+documentacion/
