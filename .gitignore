@@ -1,4 +1,4 @@
-# Entornos, cachés y archivos generados
+# Entorno local y cachés
 .venv/
 venv/
 __pycache__/
@@ -6,21 +6,24 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 
-# Credenciales y configuración privada
+# Archivos regenerados y material ajeno al código de entrega
+resultados/
+.backups/
+documentacion/
+paper/
+presentacion/
+
+# CSV originales y preparados: entradas locales
+# El diccionario sí se versiona.
+datos/*.csv
+!datos/diccionario_datos.csv
+datos/*.parquet
+datos/*.zip
+datos/raw/
+
+# Credenciales y archivos temporales
 .env
 .env.*
 kaggle.json
 *.pem
-
-# Datos originales (no redistribuir sin revisar licencia)
-datos/*.csv
-datos/*.parquet
-datos/*.zip
-datos/raw/
-!datos/diccionario_datos.csv
-
-# Archivos temporales de Office
 ~$*
-
-# Evidencias y manual privado (no versionar)
-documentacion/

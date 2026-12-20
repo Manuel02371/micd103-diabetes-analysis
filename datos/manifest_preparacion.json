@@ -1,0 +1,20 @@
+{
+  "archivo_original": "diabetes_binary_health_indicators_BRFSS2015.csv",
+  "sha256_original": "19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0",
+  "archivo_preparado": "diabetes_preparada.csv",
+  "sha256_preparado": "41bebacb6220bc02b11ff301ff6a947302705ab88eb1fe743804ee90f34f6942",
+  "filas": 243833,
+  "columnas": 22,
+  "filas_eliminadas": 9847,
+  "nulos_imputados": 0,
+  "extremos_recortados": 0,
+  "filas_repetidas_conservadas": 24203,
+  "memoria_antes_mib": 42.5795,
+  "memoria_despues_mib": 5.1159,
+  "reduccion_memoria_pct": 87.9851,
+  "codigo_dtype_para_recarga": "uint8",
+  "criterio_exclusion": "BMI < Q1 - 1.5*IQR o BMI > Q3 + 1.5*IQR",
+  "limite_inferior_bmi": 13.5,
+  "limite_superior_bmi": 41.5,
+  "estado_preparacion": "Exclusión IQR aplicada en esta versión de prueba; revisión posterior pendiente"
+}

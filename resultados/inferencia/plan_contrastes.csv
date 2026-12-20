@@ -1,4 +1,0 @@
-id,variable,prueba,contraste,alfa_familiar,ajuste,bilateral
-H1,HighBP,Chi-cuadrado Pearson,"proporción clase 1, hipertensión sí − no",0.05,Holm,True
-H2,BMI,t de Welch,"media IMC, clase 1 − clase 0",0.05,Holm,True
-H3,PhysActivity,Chi-cuadrado Pearson,"proporción clase 1, actividad sí − no",0.05,Holm,True

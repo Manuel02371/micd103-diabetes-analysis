@@ -1,18 +1,18 @@
-# Fuente de datos - Diabetes Health Indicators
+# Datos del proyecto
 
-## Archivo elegido
-`diabetes_binary_health_indicators_BRFSS2015.csv`.
+## Archivos
 
-- Autor de la preparación del dataset: Alex Teboul.
-- Fuente: https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset
-- Fuente original de la encuesta: CDC BRFSS 2015, https://www.cdc.gov/brfss/annual_data/annual_2015.html
-- Documentación complementaria: https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators
-- Dimensiones documentadas: 253 680 filas, 21 predictores y una variable objetivo. Verificar al cargar el CSV.
-- `Diabetes_binary`: 0 = sin diabetes y 1 = prediabetes o diabetes. Datos transversales autorreportados, no incidencia futura ni diagnóstico clínico.
-- Selección: versión completa no balanceada. No concatenar las tres variantes del dataset; son versiones derivadas del mismo estudio.
-- Licencia: verificar la ficha original de Kaggle antes de redistribuir el CSV. El archivo original permanece local y excluido por `.gitignore`.
+- `diabetes_binary_health_indicators_BRFSS2015.csv`: versión binaria completa, sin balancear. Entrada de 01 y 02.
+- `diccionario_datos.csv`: descripción y tipo de las 22 variables. Debe permanecer junto al original.
+- `diabetes_preparada.csv`: salida de 02 y entrada de 03, 04 y 05.
+- `manifest_preparacion.json`: registro de 02 con huellas, dimensiones y decisiones del preparado. Entrada de 05.
 
-## Protocolo de carga
-Descargar exclusivamente el archivo seleccionado y colocarlo en esta carpeta. No modificar el original. Registrar tamaño, hash SHA-256, esquema, formas y distribución de clases tras la carga. El diccionario de datos se construirá al validar las columnas y los dominios.
+El original tiene 253.680 respuestas y 22 columnas. `Diabetes_binary` vale 0 para la clase sin diabetes y 1 para prediabetes o diabetes autorreportadas. Después del filtro IQR de índice de masa corporal quedan 243.833 respuestas.
 
-Estado: CSV descargado por Manuel y validado el 19/12/2026. 22,738,154 bytes; SHA-256 19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0. 253,680 filas y 22 columnas. Sin nulos ni valores fuera de dominios básicos comprobados. 24,206 filas exactamente repetidas (conservar inicialmente; sin identificador de persona). Clases: 0 = 218,334 (86.07%); 1 = 35,346 (13.93%). Evidencias agregadas en resultados/ y diccionario en datos/. Licencia pendiente de confirmación.
+## Obtener los datos
+
+Descarga el archivo indicado de [Diabetes Health Indicators, Alex Teboul, Kaggle](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset) y colócalo en esta carpeta. La encuesta de referencia es [BRFSS 2015, CDC](https://www.cdc.gov/brfss/annual_data/annual_2015.html).
+
+No concatenes las otras variantes del dataset. Los notebooks no modifican el CSV original. Su tamaño comprobado es 22.738.154 bytes y su SHA-256 es `19f367e3e3350768f0c144c5d73ee5b355f67a57eaaa86ca7bd8aec594d8b1d0`.
+
+El original y el preparado están disponibles localmente, pero se excluyen de Git mediante `.gitignore`. Una vez descargado el original, ejecuta 02 para regenerar el preparado y `manifest_preparacion.json`. El diccionario y el registro JSON se conservan dentro de `datos/`.
