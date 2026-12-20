@@ -10,11 +10,12 @@ __pycache__/
 resultados/
 .backups/
 documentacion/
-paper/
+[Pp]aper/
 presentacion/
 
-# Datos locales: solo se conserva el diccionario de variables
+# CSV locales: se conservan las instrucciones y el diccionario
 datos/*
+!datos/README.md
 !datos/diccionario_datos.csv
 
 # Credenciales y archivos temporales
