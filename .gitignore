@@ -13,13 +13,9 @@ documentacion/
 paper/
 presentacion/
 
-# CSV originales y preparados: entradas locales
-# El diccionario sí se versiona.
-datos/*.csv
+# Datos locales: solo se conserva el diccionario de variables
+datos/*
 !datos/diccionario_datos.csv
-datos/*.parquet
-datos/*.zip
-datos/raw/
 
 # Credenciales y archivos temporales
 .env

@@ -44,9 +44,9 @@ El directorio de trabajo debe ser esta carpeta, donde está `datos/`.
 - `datos/diabetes_binary_health_indicators_BRFSS2015.csv`: archivo original, con 253.680 respuestas y 22 columnas.
 - `datos/diccionario_datos.csv`: nombres y significado de las 22 variables.
 - `datos/diabetes_preparada.csv`: muestra preparada por el notebook 02.
-- `datos/manifest_preparacion.json`: registro de preparación generado por 02 y utilizado por 05 para comprobar sus entradas.
+- `datos/manifest_preparacion.json`: registro local de preparación generado por 02; no es una entrada del modelamiento.
 
-Los CSV original y preparado se mantienen localmente y están excluidos de Git. En una descarga nueva del repositorio, coloca el archivo original en `datos/` y ejecuta 02 para generar el preparado y su registro. El diccionario se conserva en el repositorio. Consulta [datos/README.md](datos/README.md).
+Los CSV original y preparado se mantienen localmente y están excluidos de Git. En una descarga nueva del repositorio, coloca el archivo original en `datos/` y ejecuta 02 para generar el preparado y su registro. El diccionario se conserva en el repositorio porque 02 y 03 lo necesitan; contiene descripciones de variables, no registros de respuestas. Los demás archivos de `datos/` y el entorno `.venv/` quedan excluidos.
 
 Fuente: [Diabetes Health Indicators, Alex Teboul, Kaggle](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset), derivado de [BRFSS 2015, CDC](https://www.cdc.gov/brfss/annual_data/annual_2015.html).
 
@@ -63,7 +63,7 @@ Ejecuta los notebooks de 00 a 05, desde un kernel nuevo en cada uno, con **Resta
 | 04 | Contrasta hipertensión, índice de masa corporal y actividad física frente a la clase positiva. |
 | 05 | Prepara particiones, entrena candidatos, elige modelo y umbral en validación y evalúa sus errores. |
 
-Con los cuatro archivos de entrada ya disponibles en `datos/`, 03, 04 y 05 pueden ejecutarse sin resultados previos. Las tablas y figuras exportadas se generan automáticamente en `resultados/`, que está excluida de Git. Se puede retirar esa carpeta sin borrar las entradas del análisis.
+Una vez generado `datos/diabetes_preparada.csv`, 03 puede ejecutarse con ese archivo y el diccionario. Los cuadernos 04 y 05 leen únicamente el CSV preparado; no requieren resultados de otros análisis. Las tablas y figuras exportadas se generan automáticamente en `resultados/`, que está excluida de Git. Se puede retirar esa carpeta sin borrar las entradas del análisis.
 
 ## Decisiones y resultados
 
